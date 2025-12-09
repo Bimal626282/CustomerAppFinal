@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-
+// test 1; added my first change
 namespace CustomerAppFinal
 {
     class Product
@@ -47,7 +47,7 @@ namespace CustomerAppFinal
     {
         static void Main(string[] args)
         {
-            Customer Cust1 = new Customer(1, "Hemanta", "grbimal11@gmail.com");
+            Customer Cust1 = new Customer(1, "Biweekly6", "grbimal11@gmail.com");
             Customer Cust2 = new Customer(2, "Guragain", "20032737@students.koi.edu.au");
 
             Product p1 = new Product(101, "Laptop", 1200.00);
