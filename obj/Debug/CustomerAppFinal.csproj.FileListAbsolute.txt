@@ -1,0 +1,7 @@
+C:\Users\grbim\source\repos\CustomerAppFinal\bin\Debug\CustomerAppFinal.exe.config
+C:\Users\grbim\source\repos\CustomerAppFinal\bin\Debug\CustomerAppFinal.exe
+C:\Users\grbim\source\repos\CustomerAppFinal\bin\Debug\CustomerAppFinal.pdb
+C:\Users\grbim\source\repos\CustomerAppFinal\obj\Debug\CustomerAppFinal.csproj.AssemblyReference.cache
+C:\Users\grbim\source\repos\CustomerAppFinal\obj\Debug\CustomerAppFinal.csproj.CoreCompileInputs.cache
+C:\Users\grbim\source\repos\CustomerAppFinal\obj\Debug\CustomerAppFinal.exe
+C:\Users\grbim\source\repos\CustomerAppFinal\obj\Debug\CustomerAppFinal.pdb
